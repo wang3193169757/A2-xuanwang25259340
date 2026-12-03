@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Run AssignmentTwo",
+      "request": "launch",
+      "mainClass": "AssignmentTwo",
+      "projectName": "A2-x.wang.25",
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}
