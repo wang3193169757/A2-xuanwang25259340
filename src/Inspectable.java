@@ -64,3 +64,4 @@ public interface Inspectable {
         return inspectionRecord().getCount();
     }
 }
+
